@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow">Career dashboard</p>
+        <h1>Discover roles with a sharper, more focused job board.</h1>
+        <p class="hero-subtitle">Browse openings, narrow them instantly, and keep your shortlist close without losing the simple workflow you already have.</p>
+        <div class="hero-stats">
+          <div class="stat-chip">12 Active Listings</div>
+          <div class="stat-chip">Multi-filter Search</div>
+          <div class="stat-chip">Saved Job Shelf</div>
+        </div>
+      </div>
+
+      <aside class="hero-highlight" aria-label="Portal overview">
+        <p class="highlight-label">Quick Snapshot</p>
+        <div class="highlight-metric">
+          <strong id="heroPrimaryMetric">12</strong>
+          <span>roles available right now</span>
+        </div>
+        <p class="highlight-text">Built for fast scanning, shortlisting, and staying organized while comparing openings.</p>
+      </aside>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="overview-grid" aria-label="Overview metrics">
+      <article class="overview-card">
+        <p class="overview-label">Visible Jobs</p>
+        <strong id="overviewVisibleCount">0</strong>
+        <span>matching your current filters</span>
+      </article>
+
+      <article class="overview-card">
+        <p class="overview-label">Saved Jobs</p>
+        <strong id="overviewSavedCount">0</strong>
+        <span>stored in your shortlist</span>
+      </article>
+
+      <article class="overview-card overview-card-wide">
+        <p class="overview-label">Current Filter View</p>
+        <strong id="filterSummary">Showing all jobs</strong>
+        <span>updates as you search and refine roles or locations</span>
+      </article>
+    </section>
+
+    <section class="controls-panel">
+      <div class="panel-heading">
+        <div>
+          <p class="section-kicker">Refine Results</p>
+          <h2>Search and filter your dashboard</h2>
+        </div>
+        <div class="panel-pill">Live results</div>
+      </div>
+
+      <section class="controls">
+        <label class="control-field control-search">
+          <span>Keyword Search</span>
+          <input type="text" id="searchInput" placeholder="Search by title, company, or location" />
+        </label>
+
+        <label class="control-field">
+          <span>Location</span>
+          <select id="locationFilter">
+            <option value="all">All Locations</option>
+          </select>
+        </label>
+
+        <label class="control-field">
+          <span>Role</span>
+          <select id="roleFilter">
+            <option value="all">All Roles</option>
+          </select>
+        </label>
+      </section>
+    </section>
+
+    <section class="list-panel">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Open Positions</p>
+          <h2>Available Jobs</h2>
+        </div>
+        <div id="jobCount" class="meta"></div>
+      </div>
+      <div id="jobsGrid" class="jobs-grid"></div>
+    </section>
+
+    <section class="list-panel saved-panel">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Your Shortlist</p>
+          <h2>Saved Jobs</h2>
+        </div>
+        <div id="savedCount" class="meta"></div>
+      </div>
+      <div id="savedJobsGrid" class="jobs-grid"></div>
+    </section>
+  </main>
+
+  <script src="dist/script.js"></script>
+</body>
+</html>
+

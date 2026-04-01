@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2018",
+    "lib": ["DOM", "ES2018"],
+    "module": "none",
+    "strict": true,
+    "noEmitOnError": true,
+    "outFile": "dist/script.js"
+  },
+  "include": ["script.ts"]
+}
